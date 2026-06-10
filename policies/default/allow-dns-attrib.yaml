@@ -1,0 +1,7 @@
+apiVersion: projectcalico.org/v3
+kind: NetworkPolicy
+metadata:
+  name: allow-dns-attrib
+  namespace: default
+spec:
+  selector: all()
