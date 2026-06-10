@@ -1,0 +1,9 @@
+apiVersion: projectcalico.org/v3
+metadata:
+  name: default.p1
+  uid: ''
+spec:
+  tier: default
+  order: 0
+  egress: []
+  ingress: []
