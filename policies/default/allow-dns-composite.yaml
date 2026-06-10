@@ -1,0 +1,7 @@
+apiVersion: projectcalico.org/v3
+kind: NetworkPolicy
+metadata:
+  name: allow-dns-composite
+  namespace: default
+spec:
+  selector: all()
